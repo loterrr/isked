@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Calendar Body Page (Warm Cream) -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:strokeColor="#131F33"
+        android:strokeWidth="2"
+        android:pathData="M 8,8 H 40 A 4,4 0 0 1 44,12 V 40 A 4,4 0 0 1 40,44 H 8 A 4,4 0 0 1 4,40 V 12 A 4,4 0 0 1 8,8 Z" />
+
+    <!-- Top Binder Header Bar (Coral Orange) -->
+    <path
+        android:fillColor="#FF5A36"
+        android:strokeColor="#131F33"
+        android:strokeWidth="2"
+        android:pathData="M 8,8 H 40 A 4,4 0 0 1 44,12 V 20 H 4 V 12 A 4,4 0 0 1 8,8 Z" />
+
+    <!-- Left Binder Ring (Yellow Pin) -->
+    <path
+        android:fillColor="#FFC800"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1.8"
+        android:pathData="M 12,3 H 16 A 2,2 0 0 1 18,5 V 13 A 2,2 0 0 1 16,15 H 12 A 2,2 0 0 1 10,13 V 5 A 2,2 0 0 1 12,3 Z" />
+
+    <!-- Right Binder Ring (Yellow Pin) -->
+    <path
+        android:fillColor="#FFC800"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1.8"
+        android:pathData="M 28,3 H 32 A 2,2 0 0 1 34,5 V 13 A 2,2 0 0 1 32,15 H 28 A 2,2 0 0 1 26,13 V 5 A 2,2 0 0 1 28,3 Z" />
+
+    <!-- Calendar Grid Slots (Colorful Schedule Blocks with Dark Outlines) -->
+    <!-- Row 1: Coral, Teal, Yellow -->
+    <path
+        android:fillColor="#FF5A36"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1"
+        android:pathData="M 8,24 h 7 v 6 h -7 z" />
+    <path
+        android:fillColor="#00C9A7"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1"
+        android:pathData="M 19,24 h 7 v 6 h -7 z" />
+    <path
+        android:fillColor="#FFC800"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1"
+        android:pathData="M 30,24 h 7 v 6 h -7 z" />
+
+    <!-- Row 2: Blue, Pink, Purple -->
+    <path
+        android:fillColor="#5C88DA"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1"
+        android:pathData="M 8,33 h 7 v 6 h -7 z" />
+    <path
+        android:fillColor="#F46090"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1"
+        android:pathData="M 19,33 h 7 v 6 h -7 z" />
+    <path
+        android:fillColor="#A855F7"
+        android:strokeColor="#131F33"
+        android:strokeWidth="1"
+        android:pathData="M 30,33 h 7 v 6 h -7 z" />
+</vector>

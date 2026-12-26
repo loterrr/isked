@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Hard Drop Shadow (Neo-Brutalist 2.5px offset) -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 39,38.5 H 69 A 6,6 0 0 1 75,44.5 V 72.5 A 6,6 0 0 1 69,78.5 H 39 A 6,6 0 0 1 33,72.5 V 44.5 A 6,6 0 0 1 39,38.5 Z" />
+
+    <!-- Calendar Base Card (Warm Cream #FAF6EE) -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.5"
+        android:pathData="M 37,36 H 67 A 6,6 0 0 1 73,42 V 70 A 6,6 0 0 1 67,76 H 37 A 6,6 0 0 1 31,70 V 42 A 6,6 0 0 1 37,36 Z" />
+
+    <!-- Top Calendar Header Banner (Coral Orange #FF5A36) -->
+    <path
+        android:fillColor="#FF5A36"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.5"
+        android:pathData="M 37,36 H 67 A 6,6 0 0 1 73,42 V 49 H 31 V 42 A 6,6 0 0 1 37,36 Z" />
+
+    <!-- Left Binder Ring Shadow -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 41.5,31 H 43.5 A 2,2 0 0 1 45.5,33 V 40 A 2,2 0 0 1 43.5,42 H 41.5 A 2,2 0 0 1 39.5,40 V 33 A 2,2 0 0 1 41.5,31 Z" />
+
+    <!-- Left Binder Ring (Bright Yellow #FFC800) -->
+    <path
+        android:fillColor="#FFC800"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.0"
+        android:pathData="M 39.5,29 H 41.5 A 2,2 0 0 1 43.5,31 V 38 A 2,2 0 0 1 41.5,40 H 39.5 A 2,2 0 0 1 37.5,38 V 31 A 2,2 0 0 1 39.5,29 Z" />
+
+    <!-- Right Binder Ring Shadow -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 62.5,31 H 64.5 A 2,2 0 0 1 66.5,33 V 40 A 2,2 0 0 1 64.5,42 H 62.5 A 2,2 0 0 1 60.5,40 V 33 A 2,2 0 0 1 62.5,31 Z" />
+
+    <!-- Right Binder Ring (Bright Yellow #FFC800) -->
+    <path
+        android:fillColor="#FFC800"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="2.0"
+        android:pathData="M 60.5,29 H 62.5 A 2,2 0 0 1 64.5,31 V 38 A 2,2 0 0 1 62.5,40 H 60.5 A 2,2 0 0 1 58.5,38 V 31 A 2,2 0 0 1 60.5,29 Z" />
+
+    <!-- Schedule Grid Slots (6 Colorful Course Blocks) -->
+    <!-- Row 1: Coral, Mint Teal, Yellow -->
+    <path
+        android:fillColor="#FF5A36"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M 36.5,53.5 h 8.5 v 7.5 h -8.5 z" />
+    <path
+        android:fillColor="#00C9A7"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M 47.5,53.5 h 9 v 7.5 h -9 z" />
+    <path
+        android:fillColor="#FFC800"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M 59,53.5 h 8.5 v 7.5 h -8.5 z" />
+
+    <!-- Row 2: Arcade Blue, Rose Pink, Lavender Purple -->
+    <path
+        android:fillColor="#5C88DA"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M 36.5,64.5 h 8.5 v 7.5 h -8.5 z" />
+    <path
+        android:fillColor="#F46090"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M 47.5,64.5 h 9 v 7.5 h -9 z" />
+    <path
+        android:fillColor="#A855F7"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M 59,64.5 h 8.5 v 7.5 h -8.5 z" />
+</vector>

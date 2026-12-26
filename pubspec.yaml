@@ -1,0 +1,68 @@
+name: isked
+# Created by Loter. Authorship credit is bundled in AUTHORS.md.
+description: "iSked — Smart Schedule Auto-Maker"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Database
+  drift: ^2.23.1
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+  # OCR
+  google_mlkit_text_recognition: ^0.14.0
+
+  # Image
+  image_picker: ^1.1.2
+  camera: ^0.12.0+2
+
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  shared_preferences: ^2.5.3
+  share_plus: ^10.1.4
+
+  # Animations
+  flutter_animate: ^4.5.2
+  flutter_local_notifications: ^22.3.0
+  home_widget: ^0.9.3
+  google_fonts: ^8.2.1
+  timezone: ^0.11.1
+  file_picker: ^11.0.3
+  encrypt: ^5.0.3
+  crypto: ^3.0.7
+  pointycastle: ^3.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code generation
+  build_runner: ^2.4.14
+  drift_dev: ^2.23.1
+  riverpod_generator: ^2.6.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - AUTHORS.md
+    - assets/images/isked_logo.png
+

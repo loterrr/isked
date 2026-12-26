@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --coral: #FF5A36;
+  --coral-cta: #D83818;
+  --coral-ink: #C23616;
+  --yellow: #FFC800;
+  --teal: #00C9A7;
+  --teal-ink: #0F766E;
+  --pink: #F46090;
+  --blue: #5C88DA;
+  --purple: #A855F7;
+  --purple-cta: #7E22CE;
+  --danger: #C82828;
+
+  --bg-canvas: #FAF6EE;
+  --bg-surface: #FFFDF9;
+  --bg-subtle: #F2ECE0;
+  --text-primary: #1E293B;
+  --text-muted: #475569;
+  --outline: #1E293B;
+  --shadow-color: #1E293B;
+  --border-soft: #CBD5E1;
+  --coral-soft: #FFEBE6;
+  --teal-soft: #E0FAF4;
+  --yellow-soft: #FFF7D6;
+  --purple-soft: #F3E8FF;
+  --danger-soft: #FDE8E8;
+
+  --font-display: 'Fredoka', ui-rounded, system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    min-height: 100%;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Accessibility skip link and screen-reader utility. */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 2px solid var(--outline);
+  background: var(--yellow);
+  color: #1E293B;
+  font-family: var(--font-display);
+  font-weight: 700;
+  box-shadow: 4px 4px 0 var(--shadow-color);
+}
+
+:where(a:any-link, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 2px;
+}
+
+/* Neo-Brutalist tactile shadows and borders. */
+.neo-border {
+  border: 2px solid var(--outline);
+}
+
+.neo-shadow {
+  box-shadow: 4px 4px 0 var(--shadow-color);
+}
+
+.neo-shadow-sm {
+  box-shadow: 2px 2px 0 var(--shadow-color);
+}
+
+.neo-shadow-lg {
+  box-shadow: 6px 6px 0 var(--shadow-color);
+}
+
+.neo-pressable {
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 140ms ease;
+}
+
+.neo-pressable:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+}
+
+.neo-pressable:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--shadow-color);
+}
+
+/* Subtle Memphis grid backdrop on main workspace. */
+.memphis-dots {
+  background-image: radial-gradient(color-mix(in srgb, var(--outline) 10%, transparent) 1.25px, transparent 1.25px);
+  background-size: 22px 22px;
+}
+
+/* Native modal dialog top-layer and scroll containment rules. */
+dialog.neo-dialog {
+  margin: auto;
+  padding: 0;
+  max-width: min(92vw, 600px);
+  width: 100%;
+  max-height: 88dvh;
+  overflow: auto;
+  border: 2.5px solid var(--outline);
+  border-radius: 20px;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: 6px 6px 0 var(--shadow-color);
+}
+
+dialog.neo-dialog.neo-dialog-wide {
+  max-width: min(95vw, 960px);
+}
+
+dialog.neo-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.neo-dialog::backdrop {
+  background: rgb(19 31 51 / 0.58);
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Defer form error states until user interaction or submit attempt. */
+.neo-field-error {
+  display: none;
+  color: var(--danger);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+.neo-control:is(:user-invalid, .user-invalid-fallback) {
+  border-color: var(--danger);
+  background-color: var(--danger-soft);
+}
+
+.neo-control:is(:user-invalid, .user-invalid-fallback) ~ .neo-field-error,
+.neo-field-group:has(.neo-control:is(:user-invalid, .user-invalid-fallback)) .neo-field-error {
+  display: block;
+}
+
+@media (pointer: coarse) {
+  .neo-touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neo-pressable {
+    transition: none;
+  }
+}

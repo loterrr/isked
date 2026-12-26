@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="200">
+    <!-- Card Outer Background (Warm Cream) with Rounded Corners & Dark Border -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="5"
+        android:pathData="M 22,5 H 378 A 22,22 0 0 1 400,27 V 173 A 22,22 0 0 1 378,195 H 22 A 22,22 0 0 1 0,173 V 27 A 22,22 0 0 1 22,5 Z" />
+
+    <!-- Header Badge Pill -->
+    <path
+        android:fillColor="#FF5A36"
+        android:pathData="M 18,18 H 150 A 6,6 0 0 1 156,24 V 36 A 6,6 0 0 1 150,42 H 18 A 6,6 0 0 1 12,36 V 24 A 6,6 0 0 1 18,18 Z" />
+
+    <!-- Subtitle Bar -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M 170,24 H 320 V 36 H 170 Z" />
+
+    <!-- Logo Accent -->
+    <path
+        android:fillColor="#FF5A36"
+        android:pathData="M 364,18 h 18 v 18 h -18 z" />
+
+    <!-- 5 Day Columns with Stacked Specific Class Chips -->
+    <!-- Day 1 MON -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 16,56 H 82 A 6,6 0 0 1 88,62 V 76 A 6,6 0 0 1 82,82 H 16 A 6,6 0 0 1 10,76 V 62 A 6,6 0 0 1 16,56 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:pathData="M 16,88 H 82 A 8,8 0 0 1 88,96 V 172 A 8,8 0 0 1 82,180 H 16 A 8,8 0 0 1 10,172 V 96 A 8,8 0 0 1 16,88 Z" />
+    <!-- Class 1 & 2 Chips inside MON -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M 14,94 H 84 V 130 H 14 Z" />
+    <path
+        android:fillColor="#FF5A36"
+        android:pathData="M 18,98 H 40 V 104 H 18 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 18,108 H 78 V 114 H 18 Z" />
+
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M 14,136 H 84 V 172 H 14 Z" />
+    <path
+        android:fillColor="#FF5A36"
+        android:pathData="M 18,140 H 40 V 146 H 18 Z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 18,150 H 78 V 156 H 18 Z" />
+
+    <!-- Day 2 TUE -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 94,56 H 160 A 6,6 0 0 1 166,62 V 76 A 6,6 0 0 1 160,82 H 94 A 6,6 0 0 1 88,76 V 62 A 6,6 0 0 1 94,56 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:pathData="M 94,88 H 160 A 8,8 0 0 1 166,96 V 172 A 8,8 0 0 1 160,180 H 94 A 8,8 0 0 1 88,172 V 96 A 8,8 0 0 1 94,88 Z" />
+    <!-- Class 1 & 2 Chips inside TUE -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M 92,94 H 162 V 130 H 92 Z" />
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M 92,136 H 162 V 172 H 92 Z" />
+
+    <!-- Day 3 WED -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 172,56 H 238 A 6,6 0 0 1 244,62 V 76 A 6,6 0 0 1 238,82 H 172 A 6,6 0 0 1 166,76 V 62 A 6,6 0 0 1 172,56 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:pathData="M 172,88 H 238 A 8,8 0 0 1 244,96 V 172 A 8,8 0 0 1 238,180 H 172 A 8,8 0 0 1 166,172 V 96 A 8,8 0 0 1 172,88 Z" />
+    <!-- Class 1 & 2 Chips inside WED -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M 170,94 H 240 V 130 H 170 Z" />
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M 170,136 H 240 V 172 H 170 Z" />
+
+    <!-- Day 4 TH -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 250,56 H 316 A 6,6 0 0 1 322,62 V 76 A 6,6 0 0 1 316,82 H 250 A 6,6 0 0 1 244,76 V 62 A 6,6 0 0 1 250,56 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="3"
+        android:pathData="M 250,88 H 316 A 8,8 0 0 1 322,96 V 172 A 8,8 0 0 1 316,180 H 250 A 8,8 0 0 1 244,172 V 96 A 8,8 0 0 1 250,88 Z" />
+    <!-- Class 1 inside TH -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M 248,94 H 318 V 130 H 248 Z" />
+
+    <!-- Day 5 FRI (Free / Highlighted) -->
+    <path
+        android:fillColor="#FF5A36"
+        android:pathData="M 328,56 H 394 A 6,6 0 0 1 400,62 V 76 A 6,6 0 0 1 394,82 H 328 A 6,6 0 0 1 322,76 V 62 A 6,6 0 0 1 328,56 Z" />
+    <path
+        android:fillColor="#FFF3E0"
+        android:strokeColor="#FF5A36"
+        android:strokeWidth="4"
+        android:pathData="M 328,88 H 394 A 8,8 0 0 1 400,96 V 172 A 8,8 0 0 1 394,180 H 328 A 8,8 0 0 1 322,172 V 96 A 8,8 0 0 1 328,88 Z" />
+</vector>

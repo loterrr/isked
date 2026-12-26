@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="200">
+    <!-- Card Outer Background (Midnight Navy) with Rounded Corners & Light Border -->
+    <path
+        android:fillColor="#131F33"
+        android:strokeColor="#FAF6EE"
+        android:strokeWidth="5"
+        android:pathData="M 22,5 H 378 A 22,22 0 0 1 400,27 V 173 A 22,22 0 0 1 378,195 H 22 A 22,22 0 0 1 0,173 V 27 A 22,22 0 0 1 22,5 Z" />
+
+    <!-- Header Badge (Bright Yellow) -->
+    <path
+        android:fillColor="#FFC800"
+        android:pathData="M 24,20 H 170 A 6,6 0 0 1 176,26 V 38 A 6,6 0 0 1 170,44 H 24 A 6,6 0 0 1 18,38 V 26 A 6,6 0 0 1 24,20 Z" />
+
+    <!-- Logo Accent -->
+    <path
+        android:fillColor="#FFC800"
+        android:pathData="M 356,20 h 22 v 22 h -22 z" />
+
+    <!-- Title Bar (Warm Cream) -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M 24,64 H 220 V 86 H 24 Z" />
+
+    <!-- Subtitle Bar (Muted Slate) -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M 24,96 H 280 V 110 H 24 Z" />
+
+    <!-- Sample Task Item Card -->
+    <path
+        android:fillColor="#1D2B44"
+        android:pathData="M 24,136 H 376 A 8,8 0 0 1 384,144 V 172 A 8,8 0 0 1 376,180 H 24 A 8,8 0 0 1 16,172 V 144 A 8,8 0 0 1 24,136 Z" />
+    <path
+        android:fillColor="#FF5A36"
+        android:pathData="M 24,136 H 32 V 180 H 24 Z" />
+</vector>
